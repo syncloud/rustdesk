@@ -3,7 +3,7 @@ import { shoot } from '../helpers/screenshot'
 import { saveClientConfig, saveToken } from '../helpers/state'
 import { credsFromEnv, open, openApp } from '../helpers/syncloud'
 
-const domain = `rustdesk.${process.env.PLAYWRIGHT_DOMAIN ?? 'bookworm.com'}`
+const domain = `rustdesk.${process.env.PLAYWRIGHT_DOMAIN ?? 'trixie.com'}`
 
 test('signs in through Syncloud and shows the running server with its key', async ({ page }) => {
   await openApp(page)

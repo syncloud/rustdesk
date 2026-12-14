@@ -12,9 +12,9 @@ local rustdesk = '1.1.17-syncloud.1';
 local rustdesk_client = '1.5.0';
 local ubuntu = '24.04';
 
-local platform = '26.08.01';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local platform = '26.12.01';
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 
