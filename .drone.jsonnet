@@ -12,7 +12,7 @@ local rustdesk = '1.1.17-syncloud.1';
 local rustdesk_client = '1.5.0';
 local ubuntu = '24.04';
 
-local platform = '26.12.01';
+local platform = '26.12.02';
 local distro_default = 'trixie';
 local distros = ['trixie', 'bookworm'];
 
